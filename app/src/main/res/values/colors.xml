@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="PrimaryColor">#fea82f</color>
+    <color name="DarkPrimaryColor">#ff6701</color>
+    <color name="DarkTextColor">#810000</color>
+    <color name="TextColor">#687980</color>
+    <color name="BackgroundColor">#fcecdd</color>
+    <color name="AgeTextColor">#f8f5f1</color>
+    <color name="AgeTextBackgroundColor">#51c4d3</color>
+
+</resources>
